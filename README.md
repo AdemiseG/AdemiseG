@@ -1,7 +1,8 @@
-## Flight software and embedded systems
+## Major and brief introduction ## 
 
- SWE @ Loyola Chicago, December 2027 graduation. 
+ Cybersecurity @ Loyola Chicago, Winter 2027, expected graduation. EvTOL hobbyist on the side.
 
+Looking for Cybersecurity Engineer and Security related roles.
 
 
 
