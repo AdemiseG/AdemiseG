@@ -1,6 +1,6 @@
 ## Major and brief introduction ## 
 
- Cybersecurity @ Loyola Chicago, Winter 2027, expected graduation. EvTOL hobbyist on the side.
+ Cybersecurity @ Loyola Chicago, Winter 2027 - expected graduation. EvTOL hobbyist on the side.
 
 Looking for Cybersecurity Engineer and Security related roles. Git, Linux and Terminal profiency and some Python. 
 
