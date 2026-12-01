@@ -46,7 +46,7 @@ nearly invalidated the results.
 
 ### Tools
 
-Python · C · ArduPilot · SITL · MAVLink / pymavlink · waf · Git
+Linux · Python · Terminal · Git · 
 
 <!-- Keep this list to things you can be interviewed on. Add C++, STM32,
      SPI/I2C, RTOS, PX4 as each becomes true - an inflated list is worse
